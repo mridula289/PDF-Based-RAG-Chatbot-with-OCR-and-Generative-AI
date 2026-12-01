@@ -1,0 +1,21 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+streamlit = "*"
+langchain = "*"
+langchain-groq = "*"
+langchain-core = "*"
+langchain-community = "*"
+sentence-transformers = "*"
+pypdf = "*"
+langchain-huggingface = "*"
+langchain-text-splitters = "*"
+langchain-classic = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.13"
